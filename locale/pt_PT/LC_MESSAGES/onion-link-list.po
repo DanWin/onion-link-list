@@ -6,10 +6,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: \n"
+"Report-Msgid-Bugs-To: daniel@danwin1210.de\n"
 "POT-Creation-Date: 2023-01-26 21:02+0100\n"
-"PO-Revision-Date: 2023-01-25 18:25+0000\n"
-"Last-Translator: Weblate Admin <daniel@danwin1210.de>\n"
+"PO-Revision-Date: 2026-11-30 21:30+0000\n"
+"Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
 "Language-Team: Portuguese (Portugal) <https://weblate.danwin1210.de/projects/"
 "DanWin/onion-link-list/pt_PT/>\n"
 "Language: pt_PT\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 4.15\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: www/index.php:37
 msgid "All legitimate"
-msgstr ""
+msgstr "Todos legítimos"
 
 #: www/index.php:38 www/index.php:67 www/index.php:113
 msgid "Last added"
@@ -32,34 +32,28 @@ msgid "Offline > 1 week"
 msgstr "Offline > 1 semana"
 
 #: www/index.php:97
-#, fuzzy
-#| msgid "Onion link list"
 msgid "Onion link list - Not found"
-msgstr "Lista de links onion"
+msgstr "Lista de ligações onion - Não encontrado"
 
 #: www/index.php:99
-#, fuzzy, php-format
-#| msgid "Onion link list"
+#, php-format
 msgid "Onion link list - Searching for %s"
-msgstr "Lista de links onion"
+msgstr "Lista de ligações onion - À procura de %s"
 
 #: www/index.php:101
-#, fuzzy, php-format
-#| msgid "Onion link list"
+#, php-format
 msgid "Onion link list - Page %d"
-msgstr "Lista de links onion"
+msgstr "Lista de ligações onion - Página %d"
 
 #: www/index.php:103 www/index.php:109
-#, fuzzy, php-format
-#| msgid "Onion link list"
+#, php-format
 msgid "Onion link list - %1$s - Page %2$d"
-msgstr "Lista de links onion"
+msgstr "Lista de links onion - %1$s - Página %2$d"
 
 #: www/index.php:105 www/index.php:107 www/index.php:111 www/index.php:113
-#, fuzzy, php-format
-#| msgid "Onion link list"
+#, php-format
 msgid "Onion link list - %s"
-msgstr "Lista de links onion"
+msgstr "Lista de links onion - %s"
 
 #: www/index.php:107 www/index.php:213
 msgid "Phishing Clones"
@@ -74,6 +68,8 @@ msgid ""
 "Huge link list of Tor hidden service onions. All the darknet links you need "
 "in one place."
 msgstr ""
+"Uma enorme lista de links para onions de serviços ocultos do Tor. Todos os "
+"links da darknet de que precisa num só lugar."
 
 #: www/index.php:140 www/index.php:436 www/index.php:453
 msgid "Error: No database connection!"
@@ -87,6 +83,10 @@ msgid ""
 "receive E-Mails from people that were desperate to make money and fell for "
 "scammers, don't be one of them!"
 msgstr ""
+"Não me responsabilizo pelo conteúdo dos sites aqui indicados.  99% dos sites "
+"da dark web que vendem seja o que for são burlas. Tenha cuidado e use o bom "
+"senso. Recebo regularmente e-mails de pessoas que estavam desesperadas para "
+"ganhar dinheiro e caíram nas burlas de vigaristas. Não seja uma delas!"
 
 #: www/index.php:145
 msgid "Onion address:"
@@ -142,7 +142,7 @@ msgstr "Aprovação pendente"
 
 #: www/index.php:217
 msgid "Rejected"
-msgstr ""
+msgstr "Rejeitado"
 
 #: www/index.php:221
 msgid "Categories:"
@@ -159,11 +159,11 @@ msgstr "Um endereço válido é parecido com este: %s"
 
 #: www/index.php:233 www/index.php:246
 msgid "Error: Wrong captcha"
-msgstr ""
+msgstr "Erro: CAPTCHA incorreto"
 
 #: www/index.php:239
 msgid "Error: Captcha expired"
-msgstr ""
+msgstr "Erro: CAPTCHA expirado"
 
 #: www/index.php:268 www/admin.php:97
 msgid "Successfully added onion address!"
@@ -240,7 +240,7 @@ msgstr "Copiar:"
 
 #: www/index.php:523 www/index.php:538 www/index.php:590
 msgid "captcha image"
-msgstr ""
+msgstr "imagem do CAPTCHA"
 
 #: www/test.php:7 www/test.php:16 www/test.php:22
 msgid "Online-Test"
@@ -248,11 +248,11 @@ msgstr "Online-Teste"
 
 #: www/test.php:11 www/test.php:17 www/test.php:24
 msgid "Test whether a Tor hidden service onion is online or offline"
-msgstr ""
+msgstr "Verifique se um onion de serviço oculto do Tor está online ou offline"
 
 #: www/test.php:27 www/admin.php:160
 msgid "Onion link:"
-msgstr ""
+msgstr "Link onion:"
 
 #: www/test.php:43 www/admin.php:12 www/sitemap.php:8 cron/update.php:7
 #: cron/phishing_tests.php:8 cron/tests.php:7 helpers/tmp5.php:6
@@ -272,7 +272,7 @@ msgstr ""
 
 #: www/test.php:66
 msgid "Warning: This is a known scam!"
-msgstr ""
+msgstr "Aviso: Esta é uma burla conhecida!"
 
 #: www/test.php:71 www/test.php:106
 msgid "Yes, the service is online!"
@@ -337,7 +337,7 @@ msgstr "Promover"
 #: www/admin.php:77
 #, php-format
 msgid "Successfully promoted onion address until %1$s!"
-msgstr ""
+msgstr "Endereço onion promovido com sucesso até %1$s!"
 
 #: www/admin.php:78 www/admin.php:218
 msgid "Un-promote"
@@ -394,11 +394,11 @@ msgstr "Alternar modo de visualização"
 
 #: www/admin.php:166
 msgid "Select"
-msgstr ""
+msgstr "Selecionar"
 
 #: www/admin.php:166
 msgid "Address"
-msgstr ""
+msgstr "Endereço"
 
 #: www/admin.php:166
 msgid "Category"
@@ -406,17 +406,17 @@ msgstr "Categoria"
 
 #: www/admin.php:166
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #: www/admin.php:170
 #, php-format
 msgid "Approved: %d"
-msgstr ""
+msgstr "Aprovados: %d"
 
 #: www/admin.php:170
 #, php-format
 msgid "Locked: %d"
-msgstr ""
+msgstr "Bloqueados: %d"
 
 #: www/admin.php:174
 msgid "Clone of:"
@@ -428,79 +428,79 @@ msgstr "Bitcoins:"
 
 #: www/sitemap.php:80
 msgid "Error creating the sitemap!"
-msgstr ""
+msgstr "Erro ao criar o mapa do site!"
 
 #: www/opensearch.php:7
 msgid "Search the onion link list"
-msgstr ""
+msgstr "Pesquisar na lista de links onion"
 
 #: common_config.php:73
 msgid "Unsorted"
-msgstr ""
+msgstr "Por classificar"
 
 #: common_config.php:74
 msgid "Adult/Porn"
-msgstr ""
+msgstr "Adulto/Pornografia"
 
 #: common_config.php:75
 msgid "Communication/Social"
-msgstr ""
+msgstr "Comunicação/Social"
 
 #: common_config.php:76
 msgid "Forums"
-msgstr ""
+msgstr "Fóruns"
 
 #: common_config.php:77
 msgid "Hacking/Programming/Software"
-msgstr ""
+msgstr "Hacking/Programação/Software"
 
 #: common_config.php:78
 msgid "Hosting"
-msgstr ""
+msgstr "Alojamento"
 
 #: common_config.php:79
 msgid "Libraries/Wikis"
-msgstr ""
+msgstr "Bibliotecas/Wikis"
 
 #: common_config.php:80
 msgid "Link Lists"
-msgstr ""
+msgstr "Listas de ligações"
 
 #: common_config.php:81
 msgid "Market/Shop/Store"
-msgstr ""
+msgstr "Mercado/Loja/Comércio"
 
 #: common_config.php:82
 msgid "Other"
-msgstr ""
+msgstr "Outros"
 
 #: common_config.php:83
 msgid "Personal Sites/Blogs"
-msgstr ""
+msgstr "Sites pessoais/Blogues"
 
 #: common_config.php:84
 msgid "Security/Privacy/Encryption"
-msgstr ""
+msgstr "Segurança/Privacidade/Encriptação"
 
 #: common_config.php:85
 msgid "Whistleblowing"
-msgstr ""
+msgstr "Denúncia de irregularidades"
 
 #: common_config.php:86
 msgid "Empty/Error/Unknown"
-msgstr ""
+msgstr "Vazio/Erro/Desconhecido"
 
 #: common_config.php:87
 msgid "Cryptocurrencies"
-msgstr ""
+msgstr "Criptomoedas"
 
 #: common_config.php:88
 msgid "Scams"
-msgstr ""
+msgstr "Burlas"
 
 #: common_config.php:89
 msgid "Fun/Games/Joke"
-msgstr ""
+msgstr "Diversão/Jogos/Piadas"
 
 #: common_config.php:95
 msgid "Language:"
@@ -509,11 +509,11 @@ msgstr "Linguagem:"
 #: setup.php:8
 #, php-format
 msgid "The %s extension of PHP is required. Please install it first."
-msgstr ""
+msgstr "A extensão %s do PHP é necessária. Instale-a primeiro."
 
 #: setup.php:78
 msgid "Status: OK"
-msgstr ""
+msgstr "Estado: OK"
 
 #~ msgid "Last tested"
 #~ msgstr "Testado pela última vez"
