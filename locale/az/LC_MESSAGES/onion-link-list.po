@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: daniel@danwin1210.de\n"
 "POT-Creation-Date: 2023-01-26 21:02+0100\n"
-"PO-Revision-Date: 2026-11-30 21:30+0000\n"
-"Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
+"PO-Revision-Date: 2026-12-01 00:47+0000\n"
+"Last-Translator: Nix Hartogh <nix@nixie.online>\n"
 "Language-Team: Azerbaijani <https://weblate.danwin1210.de/projects/DanWin/"
 "onion-link-list/az/>\n"
 "Language: az\n"
@@ -297,7 +297,7 @@ msgstr "Daxil ol"
 
 #: www/admin.php:39
 msgid "Wrong Password!"
-msgstr "Səhv şifrə!"
+msgstr "Yanlış şifrə!"
 
 #: www/admin.php:55 www/admin.php:211
 msgid "Remove"
